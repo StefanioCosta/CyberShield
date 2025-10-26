@@ -1,0 +1,43 @@
+{
+  "services": {
+    "telnet": {
+      "risk": "alta",
+      "notes": "Telnet transmite credenciais em texto puro. Evitar uso."
+    },
+    "ftp": {
+      "risk": "m\u00e9dia",
+      "notes": "FTP sem TLS \u00e9 inseguro."
+    },
+    "ssh": {
+      "risk": "baixa",
+      "notes": "SSH \u00e9 seguro se atualizado.",
+      "version_checks": [
+        {
+          "match_contains": "OpenSSH_5",
+          "risk": "alta",
+          "notes": "OpenSSH 5.x \u00e9 obsoleto."
+        }
+      ]
+    },
+    "smb": {
+      "risk": "alta",
+      "notes": "SMBv1 \u00e9 inseguro."
+    },
+    "http": {
+      "risk": "m\u00e9dia",
+      "notes": "Verificar p\u00e1ginas administrativas e vers\u00f5es do servidor web."
+    }
+  },
+  "banners": [
+    {
+      "pattern": "Microsoft-IIS/6.0",
+      "risk": "alta",
+      "notes": "IIS 6.0 obsoleto."
+    },
+    {
+      "pattern": "Apache/2.2",
+      "risk": "alta",
+      "notes": "Apache 2.2 \u00e9 antigo."
+    }
+  ]
+}

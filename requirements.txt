@@ -1,0 +1,6 @@
+scapy
+python-nmap
+ttkbootstrap
+matplotlib
+reportlab
+requests
